@@ -1,8 +1,8 @@
 # SS14 Chemistry Cookbook
 
-An interactive database and guidebook for the Space Station 14 chemistry system. This website automates the retrieval of recipes directly from the game files and provides the standard community-sourced mixing guide.
+An interactive database and guidebook for the Space Station 14 chemistry system. This website automates the retrieval of recipes directly from the game files and provides the standard community-sourced mixing guide. Now with jugmix!
 
-**[View live site](https://alex-infdev.github.io/ss14-chem-cookbook/)**
+**[View live site]([https://sugarlord32.github.io/ss14-chem-cookbook-resweetened/])**
 
 ## Features
 
